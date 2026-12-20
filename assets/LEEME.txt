@@ -1,0 +1,3 @@
+Coloca aquí el archivo original de la invitación con este nombre exacto: invitacion-original.webp
+Ruta requerida: assets/invitacion-original.webp
+No recortes ni cambies los colores de la imagen. La página ya está configurada para mostrarla completa.
